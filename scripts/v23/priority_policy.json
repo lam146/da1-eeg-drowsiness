@@ -1,0 +1,176 @@
+{
+  "params": [
+    0.43,
+    36,
+    0.795,
+    2,
+    0.36,
+    12
+  ],
+  "guard": {
+    "minimum_peak": 40.0,
+    "pair_peak": 65.0,
+    "hold_windows": 8,
+    "fast_only": false,
+    "spectral_context": {
+      "check_windows": 160,
+      "check_alpha": 0.095,
+      "check_width": 0.025,
+      "max_theta_beta": 2.0,
+      "discount": 0.04,
+      "support_windows": 600,
+      "support_alpha": 0.09,
+      "support_width": 0.02,
+      "trend_windows": 240,
+      "min_trend": 0.57,
+      "adaptive": {
+        "min_slow_power": 0.76,
+        "min_risk": 0.6,
+        "fast_threshold": 0.55,
+        "min_alpha": 0.13,
+        "min_theta": 0.25,
+        "min_width": 0.015,
+        "max_theta": 0.24,
+        "history_width": 0.012,
+        "eye_trends": [
+          {
+            "windows": 60,
+            "min_theta_beta": 5.0,
+            "min_width": 0.035,
+            "confirmation": {
+              "min_theta": 0.42,
+              "min_risk": 0.58
+            }
+          },
+          {
+            "windows": 240,
+            "min_theta_beta": 2.75,
+            "min_width": 0.055
+          }
+        ],
+        "recovery": {
+          "hold_windows": 2,
+          "max_delta": 0.65,
+          "max_width": 0.003,
+          "min_risk": 0.6,
+          "rules": [
+            {
+              "windows": 60,
+              "min_delta": 0.52,
+              "max_theta": 0.2
+            },
+            {
+              "windows": 80,
+              "min_delta": 0.5,
+              "max_alpha": 0.075
+            }
+          ]
+        },
+        "quick": {
+          "windows": 20,
+          "max_delta": 0.18,
+          "min_width": 0.01,
+          "min_risk": 0.4,
+          "consecutive": 8
+        },
+        "slow_gate": {
+          "threshold": 0.55,
+          "short_windows": 80,
+          "short_delta": 0.29,
+          "short_theta": 0.31,
+          "max_risk": 0.5,
+          "long_windows": 240,
+          "long_delta": 0.25,
+          "long_theta": 0.3
+        },
+        "long_support": {
+          "windows": 720,
+          "min_alpha": 0.081,
+          "min_theta": 0.36,
+          "min_width": 0.014
+        },
+        "short_trend": {
+          "max_alpha": 0.09,
+          "min_risk": 0.58,
+          "min_slow_power": 0.7
+        },
+        "sustained_discount": {
+          "min_alpha": 0.11,
+          "min_width": 0.015,
+          "max_theta_beta": 2.2,
+          "discount": 0.08
+        },
+        "steady": {
+          "windows": 40,
+          "consecutive": 16,
+          "min_risk": 0.63,
+          "min_slow_power": 0.7,
+          "max_width": 0.009
+        }
+      }
+    },
+    "sustained_evidence": [
+      {
+        "windows": 120,
+        "min_theta": 0.38,
+        "min_width": 0.03
+      },
+      {
+        "windows": 160,
+        "min_theta": 0.28,
+        "min_width": 0.03
+      },
+      {
+        "windows": 240,
+        "min_theta": 0.32,
+        "min_width": 0.025
+      },
+      {
+        "windows": 480,
+        "min_theta": 0.3,
+        "min_width": 0.02
+      },
+      {
+        "windows": 640,
+        "min_theta": 0.3,
+        "min_width": 0.02
+      }
+    ],
+    "temporal": {
+      "review": 80,
+      "history": 80,
+      "min_theta": 0.3,
+      "max_width": 0.015,
+      "min_slow": 0.73,
+      "min_delta": 0.4,
+      "max_fast": 0.12,
+      "min_alpha": 0.2,
+      "alpha_theta": 0.15,
+      "clean_steps": 2,
+      "prior_steps": 600,
+      "repeat_span": 480,
+      "repeat_min": 40,
+      "max_gap": 20,
+      "retry_steps": 120,
+      "confirm": 4,
+      "entry_review": {
+        "windows": 160,
+        "theta": 0.35,
+        "alpha": 0.075,
+        "delta": 0.3,
+        "slow": 0.57,
+        "width": 0.02,
+        "low": 0.09,
+        "high": 0.15
+      },
+      "joint": true,
+      "spectral_review": true,
+      "quiet_eye": {
+        "width": 0.01,
+        "alpha": 0.18,
+        "fast": 0.3,
+        "theta": 0.2
+      }
+    }
+  }
+}

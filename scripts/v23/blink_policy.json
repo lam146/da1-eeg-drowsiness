@@ -1,0 +1,53 @@
+{
+  "kernel": "boxcar",
+  "smooth_s": 0.09,
+  "baseline_s": 0.55,
+  "minimum": 6,
+  "gap_s": 0.65,
+  "width_s": 0.09,
+  "max_width_s": 0.26,
+  "polarity": "negative",
+  "live": {
+    "kernel": "boxcar",
+    "smooth_s": 0.04,
+    "baseline_s": 0.55,
+    "secondary_s": null,
+    "minimum": 4,
+    "gap_s": 0.18,
+    "width_s": 0.045,
+    "max_width_s": 0.36,
+    "polarity": "negative",
+    "peak_context_s": 2.5,
+    "history_s": 32.0,
+    "shape": {
+      "low": 0.06,
+      "high": 0.2,
+      "span": 350,
+      "weak_span": 110,
+      "contrast": 5,
+      "balance": [
+        0.16,
+        0.75
+      ],
+      "noise": 22
+    },
+    "hum": {
+      "cutoff": 16,
+      "fraction": 0.25,
+      "amplitude": 70
+    },
+    "morphology": {
+      "train_gap_s": 0.14,
+      "train_width_s": 0.045,
+      "train_z": 4.5,
+      "train_span": 90,
+      "paired_z": 10,
+      "paired_lag_s": 0.12,
+      "strong_z": 8,
+      "review_span": 250,
+      "coherence": 0.85,
+      "compact_z": 3.5,
+      "compact_span": 300
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # N16 — Phát hiện buồn ngủ từ EEG đơn kênh NeuroSky
 
+**V23 cho Windows** — [Tải N16_EEG_Monitor_V23.exe](https://github.com/lam146/da1-eeg-drowsiness/raw/refs/heads/main/releases/V23/N16_EEG_Monitor_V23.exe) · [Mã nguồn và cấu hình](scripts/v23/)
+
+Chạy trực tiếp tệp EXE trên Windows. Có thể kiểm tra gói bằng lệnh `.\releases\V23\N16_EEG_Monitor_V23.exe --check` trong PowerShell từ thư mục gốc. Đây là ứng dụng thử nghiệm của đồ án, chưa được kiểm chứng để đảm bảo an toàn khi lái xe.
+
+Các script dựng lại và đánh giá V23 phụ thuộc vào gói nền, mã phụ trợ thí nghiệm và dữ liệu cục bộ ngoài kho. EXE đã đóng gói hoạt động độc lập với các tệp này.
+
 Đồ án 1, học kỳ 1 năm học 2026–2027, nhóm N16. Kho mã phục vụ theo dõi tiến độ và kiểm tra các mô-đun phần mềm của hệ thống phát hiện buồn ngủ từ EEG đơn kênh.
 
 Mục tiêu là kết hợp **đặc trưng phổ EEG và đặc trưng chớp mắt từ raw**, xây dựng mô hình phân loại tỉnh/buồn ngủ và triển khai cảnh báo âm thanh. Nhãn dữ liệu tự thu dựa trên KSS theo quy trình thí nghiệm. Thiết bị sử dụng là NeuroSky với raw danh định 512 Hz.
